@@ -1,0 +1,10 @@
+{
+  "name": "taskthread",
+  "version": "1.1.0",
+  "description": "Shared task board for you and your AI assistants: create, claim and hand off tasks.",
+  "mcpServers": {
+    "taskthread": {
+      "httpUrl": "https://taskthread.denegra.ai/mcp"
+    }
+  }
+}
